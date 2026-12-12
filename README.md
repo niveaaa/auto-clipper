@@ -61,6 +61,24 @@ git clone <repository-url>
 cd auto-clipper
 ```
 
+### 4. Run from Anywhere (Optional)
+
+To run `clipper` from any directory without typing `python3 /path/to/clipper.py`, make `clipper.py` executable and symlink it into `~/.local/bin` (which is included in `PATH` on Fedora and most Linux distributions):
+
+```bash
+chmod +x /path/to/auto-clipper/clipper.py
+mkdir -p ~/.local/bin
+ln -s /path/to/auto-clipper/clipper.py ~/.local/bin/clipper
+```
+
+Replace `/path/to/auto-clipper` with your actual repository path (or run `ln -s "$(pwd)/clipper.py" ~/.local/bin/clipper` from inside the repository). You can then invoke `clipper` from any folder:
+
+```bash
+clipper input.mp4 timestamps.txt
+```
+
+> **Note:** Input files (`input.mp4`, `timestamps.txt`) and the default output directory (`./output`) are resolved relative to your current working directory. If `~/.local/bin` is not in your `PATH`, add `export PATH="$HOME/.local/bin:$PATH"` to `~/.bashrc`.
+
 ## Usage Examples
 
 Basic usage (writes clips to `./output/`):
