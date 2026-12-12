@@ -1,0 +1,9 @@
+# Example timestamp file for FFmpeg Batch Video Clipper
+# Format: <start> - <end> (supports MM:SS and HH:MM:SS)
+# Empty lines and lines starting with # are ignored.
+
+3:36 - 3:43
+9:02 - 9:09
+12:15 - 12:28
+18:40 - 18:52
+01:02:10 - 01:03:05
